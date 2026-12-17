@@ -34,6 +34,9 @@ ninja.data = [{
           section: "News",},{id: "news-excited-to-share-that-two-of-our-papers-on-llm-post-training-and-multi-agent-model-routing-were-accepted-to-neurips-2026-tada",
           title: 'Excited to share that two of our papers, on LLM post-training and multi-agent...',
           description: "",
+          section: "News",},{id: "news-excited-to-share-that-two-of-our-papers-on-rl-for-logical-reasoning-and-self-play-for-safety-training-were-accepted-to-iclr-2027-tada",
+          title: 'Excited to share that two of our papers, on RL for logical reasoning...',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
